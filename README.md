@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="./banner.svg" width="100%" alt="Ferdiyanto Nighttime Coding Room Banner" />
+</div>
+
+<div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b26,55:24283b,100:3d59a1&height=240&section=header&text=Ferdiyanto%20Michael%20Panjaitan&fontSize=54&fontColor=c0caf5&fontAlignY=38&animation=fadeIn&desc=Software%20%C2%B7%20Engineering%20Technology&descSize=18&descColor=7aa2f7&descAlignY=58" width="100%" alt="Header" />
 </div>
 
